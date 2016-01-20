@@ -3,3 +3,23 @@
 I want to build a dew shield that both fits well on my LX200 telescope and has temperature control. The dew shield that I have built is inspired by [T.J. Nelson](http://randombio.com/dewshield.html), although I do improve on his design. Even without the temperature controller, the dew shield is, IMO, quite good. The _coup de grace_, that makes this the _Ultimate Dew Shield_ is the integrated temperature controller.
 
 The temperature controller that I have built measures the ambient temperature and the dew point (with a humidity sensor) to ensure that the measured temperature within the dew shield is always above the dew point. I built the controller around an [Arduino Pro Micro](https://www.sparkfun.com/products/12640) that takes in all the sensor data and calculates the amount of heat needed to keep the dew shield temperature at the required level. Please see the document [Analysis of the temperature control loop](https://github.com/cytan299/ultimate_dew_shield/blob/master/writeup/control_loop.pdf) for how I made the control loop.
+
+# Guides for building the Ultimate Dew Shield
+
+Here's the guides that I have written for building the dew shield and the electronics of the controller
+
+* **Dew Shield** [assembly manual](https://github.com/cytan299/ultimate_dew_shield/tree/master/howto/dew_shield.pdf)
+* **Controller** [build guide] (https://github.com/cytan299/ultimate_dew_shield/tree/master/howto/controller.pdf)
+
+# Copyright
+All the software, documentation, hardware that I have written is
+copyright 2016 C.Y. Tan.
+
+All software is released under GPLv3
+
+All documentation is released under Creative Commons
+Attribution-ShareAlike 3.0 Unported License or GNU Free
+Documentation License, Version 1.3
+
+All hardware is released under CERN Hardware Open License v1.2
+
