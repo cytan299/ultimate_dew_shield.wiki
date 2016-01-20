@@ -1,6 +1,6 @@
 # Preface
 
-I want to build a dew shield that both fits well on my LX200 telescope and has temperature control. The dew shield that I have built is inspired by [T.J. Nelson](http://randombio.com/dewshield.html), although I do improve on his design. Even without the temperature controller, the dew shield is, IMO, quite good. The _coup de grace_, that makes this the _Ultimate Dew Shield_ is the integrated temperature controller.
+I have built a dew shield that both fits well on my LX200 telescope and has temperature control. The dew shield design is an improved one that was inspired by [T.J. Nelson](http://randombio.com/dewshield.html). Even without the temperature controller, the dew shield is, IMO, quite good. The _coup de grace_, that makes this the _Ultimate Dew Shield_ is the integrated temperature controller.
 
 The temperature controller that I have built measures the ambient temperature and the dew point (with a humidity sensor) to ensure that the measured temperature within the dew shield is always above the dew point. I built the controller around an [Arduino Pro Micro](https://www.sparkfun.com/products/12640) that takes in all the sensor data and calculates the amount of heat needed to keep the dew shield temperature at the required level. Please see the document [Analysis of the temperature control loop](https://github.com/cytan299/ultimate_dew_shield/blob/master/writeup/control_loop.pdf) for how I made the control loop.
 
@@ -32,6 +32,8 @@ or
 
 where `Tinside` is the temperature inside the dew shield, `Toutside` is the ambient temperature outside the dew shield, and `Tdewpoint` is the dew point temperature.
 
+I would suggest that `dTs = 2` degC because from experiments that I have done `dTs = 5` degC causes turbulence and the images would move around.
+
 The push button is like our appendix at this time :) , I have not thought of a use for it, but I have reserved it for future upgrades. The cabling of the controller is shown below:
 
 ![Controller cabling](https://github.com/cytan299/ultimate_dew_shield/blob/master/wiki_pics/cabling.png)
@@ -42,10 +44,10 @@ I have shown a USB cable connected to the controller. This is unnecessary unless
 
 where
 * `Time` is the time in ms since the controller started up.
-* `dTerr` is the control loop error in deg C.
-* `Toutside` is the temperature outside the dew shield, i.e. ambient temperature, in deg C.
-* `Tinside` is the temperature inside in deg C the dew shield.
-* `Tdewpoint` is the dew point temperature in deg C calculated from `Toutside` and the relative humidity.
+* `dTerr` is the control loop error in degC.
+* `Toutside` is the temperature outside the dew shield, i.e. ambient temperature, in degC.
+* `Tinside` is the temperature inside in degC the dew shield.
+* `Tdewpoint` is the dew point temperature in degC calculated from `Toutside` and the relative humidity.
 * `Humidity` is the relative humidity in % measured by the humidity probe.
 * `PWM` is the pulse width modulation factor. 0 means no power is sent to the heaters while 255 means the heaters are on 100% of the time.
 
