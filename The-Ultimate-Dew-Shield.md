@@ -10,11 +10,11 @@ The temperature controller that I have built measures the ambient temperature an
 
 # Control Loop Performance
 
-In this section, I show the accuracy of the temperature control loop. I have set the controller to keep the dew shield temperature (Tinside) to be 2 degC above the ambient temperature (Toutside). The loop error is always less than 0.5 degC after the loop catches up to the required temperature after about 500 s.
+In this section, I will show the accuracy of the temperature control loop. I have set the controller to keep the dew shield temperature (Tinside) to be 2 degC above the ambient temperature (Toutside). From this plot, you can see that the loop error is always less than 0.5 degC after the loop catches up to the required temperature after about 500 s.
 
 ![Control Loop Performance](https://github.com/cytan299/ultimate_dew_shield/blob/master/wiki_pics/track_results1.png)
 
-+/-5 degC accuracy in tracking the temperature is the design performance of the control loop.
+The control loop is designed to have a +/-5 degC accuracy which it clearly meets.
 
 
 # Guides for building the Ultimate Dew Shield
