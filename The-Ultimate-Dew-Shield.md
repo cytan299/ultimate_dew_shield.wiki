@@ -44,7 +44,7 @@ The cabling of the controller is shown below:
 
 ![Controller cabling](https://github.com/cytan299/ultimate_dew_shield/blob/master/wiki_pics/cabling.png)
 
-I have shown a USB cable connected to the controller. This is unnecessary unless you want to collect data from the controller. The output data is has the following format:
+I have shown a USB cable connected to the controller. This is unnecessary unless you want to collect data from the controller. The output data has the following format:
 
 `Time(ms) dTerr(degC) Toutside(degC) Tinside(degC) Tdewpoint(degC) Humidity(%) PWM`
 
@@ -56,6 +56,12 @@ where
 * `Tdewpoint` is the dew point temperature in degC calculated from `Toutside` and the relative humidity.
 * `Humidity` is the relative humidity in % measured by the humidity probe.
 * `PWM` is the pulse width modulation factor. 0 means no power is sent to the heaters while 255 means the heaters are on 100% of the time.
+
+### Capturing the data
+
+On a Mac, it is trivial to collect the data. First, you must locate the serial port where the controller is connected. It should be called something like `/dev/usb1121` or similar, then executing the following will write the data to a file called `data.dat` and to stdout
+
+`cat /dev/usb1121 | tee data.dat`
 
 ## Graphics display
 
