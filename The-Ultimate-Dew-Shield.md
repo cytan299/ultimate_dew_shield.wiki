@@ -6,7 +6,7 @@ The temperature controller that I have built measures the ambient temperature an
 
 # Control Loop Performance
 
-In this section, I show the accuracy of the temperature control loop. I have set the controller to keep the dew shield temperature (Tinside) to be 2 degC above the ambient (Toutside). The loop error is always less than 0.5 degC after the loop catches up to the required temperature after about 500 s.
+In this section, I show the accuracy of the temperature control loop. I have set the controller to keep the dew shield temperature (Tinside) to be 2 degC above the ambient temperature (Toutside). The loop error is always less than 0.5 degC after the loop catches up to the required temperature after about 500 s.
 
 ![Control Loop Performance](https://github.com/cytan299/ultimate_dew_shield/blob/master/wiki_pics/track_results1.png)
 
@@ -22,13 +22,13 @@ Here are the guides that I have written for building the dew shield and the elec
 
 I have made the controller really easy to operate: just add power (5 V at 3 A) in and set up the offset temperature above the ambient and dew point temperatures with the pot. The offset temperature `Ts` has the following effect:
 
-`Tinside = Tambient + Ts` when `Tambient > Tdewpoint` 
+`Tinside = Toutside + Ts` when `Toutside > Tdewpoint` 
 
 or
 
-`Tinside = Tdewpoint + Ts`when `Tambient < Tdewpoint`
+`Tinside = Tdewpoint + Ts`when `Toutside < Tdewpoint`
 
-where `Tinside` is the temperature inside the dew shield, `Tambient` is the temperature outside the dew shield, and `Tdewpoint` is the dew point temperature.
+where `Tinside` is the temperature inside the dew shield, `Toutside` is the ambient temperature outside the dew shield, and `Tdewpoint` is the dew point temperature.
 
 The push button is like our appendix at this time :) , I have not thought of a use for it, but I have reserved it for future upgrades.
 
