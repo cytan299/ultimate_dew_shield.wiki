@@ -34,7 +34,9 @@ The push button is like our appendix at this time :) , I have not thought of a u
 
 ![Controller cabling](https://github.com/cytan299/ultimate_dew_shield/blob/master/wiki_pics/cabling.png)
 
-I have shown a USB cable connected to the controller. This is unnecessary unless you want to collect data from the controller. 
+I have shown a USB cable connected to the controller. This is unnecessary unless you want to collect data from the controller. The output data is in the following format:
+
+`Time (ms) dTerr Toutside Tinside Tdewpoint Humidity(%) PWM`
 
 
 ## Graphics display
