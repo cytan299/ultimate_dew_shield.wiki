@@ -14,7 +14,7 @@ In this section, I will show the accuracy of the temperature control loop. I hav
 
 ![Control Loop Performance](https://github.com/cytan299/ultimate_dew_shield/blob/master/wiki_pics/track_results1.png)
 
-I have designed the control loop to have a +/-5 degC accuracy which it clearly meets.
+I have designed the control loop to have a +/- 5 degC accuracy which it clearly meets.
 
 
 # Guides for building the Ultimate Dew Shield
