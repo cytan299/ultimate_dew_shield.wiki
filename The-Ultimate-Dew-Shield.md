@@ -13,7 +13,7 @@ In this section, I show the accuracy of the temperature control loop. I have set
 
 # Guides for building the Ultimate Dew Shield
 
-Here's the guides that I have written for building the dew shield and the electronics of the controller
+Here are the guides that I have written for building the dew shield and the electronics of the controller
 
 * **Dew Shield** [assembly manual](https://github.com/cytan299/ultimate_dew_shield/tree/master/howto/dew_shield.pdf)
 * **Controller** [build guide] (https://github.com/cytan299/ultimate_dew_shield/tree/master/howto/controller.pdf)
