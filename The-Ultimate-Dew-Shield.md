@@ -1,6 +1,6 @@
 # Preface
 
-I have built a dew shield that both fits well on my LX200 telescope and has temperature control. The dew shield design is an improved one that was inspired by [T.J. Nelson](http://randombio.com/dewshield.html). The cool thing about this shield is that it is insulated and has metallic shells. The insulation slows down the cooling of the air trapped in the dew shield while outer silver shell reduces radiative cooling.
+I have built a dew shield that both fits well on my LX200 telescope and has temperature control. The dew shield design is an improved one that was inspired by [T.J. Nelson](http://randombio.com/dewshield.html). The cool thing about this shield is that it is insulated and has metallic shells. The insulation slows down the cooling of the air trapped in the dew shield while the outer silver shell reduces radiative cooling.
 
 Even without the temperature controller, the dew shield is, IMO, quite good. The _coup de grace_, that makes this the _Ultimate Dew Shield_ is the integrated temperature controller.
 
