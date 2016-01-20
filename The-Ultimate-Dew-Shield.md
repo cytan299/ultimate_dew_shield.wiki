@@ -4,6 +4,8 @@ I want to build a dew shield that both fits well on my LX200 telescope and has t
 
 The temperature controller that I have built measures the ambient temperature and the dew point (with a humidity sensor) to ensure that the measured temperature within the dew shield is always above the dew point. I built the controller around an [Arduino Pro Micro](https://www.sparkfun.com/products/12640) that takes in all the sensor data and calculates the amount of heat needed to keep the dew shield temperature at the required level. Please see the document [Analysis of the temperature control loop](https://github.com/cytan299/ultimate_dew_shield/blob/master/writeup/control_loop.pdf) for how I made the control loop.
 
+![Ultimate Dew Shield](https://github.com/cytan299/ultimate_dew_shield/blob/master/wiki_pics/IMG_2454.jpg)
+
 # Control Loop Performance
 
 In this section, I show the accuracy of the temperature control loop. I have set the controller to keep the dew shield temperature (Tinside) to be 2 degC above the ambient temperature (Toutside). The loop error is always less than 0.5 degC after the loop catches up to the required temperature after about 500 s.
