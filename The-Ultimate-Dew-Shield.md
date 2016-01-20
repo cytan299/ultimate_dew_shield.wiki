@@ -30,6 +30,12 @@ or
 
 where `Tinside` is the temperature inside the dew shield, `Tambient` is the temperature outside the dew shield, and `Tdewpoint` is the dew point temperature.
 
+The push button is like our appendix at this time :) , I have not thought of a use for it, but I have reserved it for the future.
+
+## Graphics display
+
+I think the coolest thing about the temperature controller is its graphics display. Each 
+
 
 
 # Copyright
