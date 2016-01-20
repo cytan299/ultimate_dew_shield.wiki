@@ -28,6 +28,10 @@ or
 
 `Tinside = Tdewpoint + Ts`when `Tambient < Tdewpoint`
 
+where `Tinside` is the temperature inside the dew shield, `Tambient` is the temperature outside the dew shield, and `Tdewpoint` is the dew point temperature.
+
+
+
 # Copyright
 All the software, documentation, hardware that I have written is
 copyright 2016 C.Y. Tan.
