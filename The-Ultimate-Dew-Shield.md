@@ -30,7 +30,12 @@ or
 
 where `Tinside` is the temperature inside the dew shield, `Toutside` is the ambient temperature outside the dew shield, and `Tdewpoint` is the dew point temperature.
 
-The push button is like our appendix at this time :) , I have not thought of a use for it, but I have reserved it for future upgrades.
+The push button is like our appendix at this time :) , I have not thought of a use for it, but I have reserved it for future upgrades. The cabling of the controller is shown below:
+
+![Controller cabling](https://github.com/cytan299/ultimate_dew_shield/blob/master/wiki_pics/cabling.png)
+
+I have shown a USB cable connected to the controller. This is unnecessary unless you want to collect data from the controller. 
+
 
 ## Graphics display
 
