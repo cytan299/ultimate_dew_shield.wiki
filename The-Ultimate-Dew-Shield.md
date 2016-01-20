@@ -36,8 +36,16 @@ The push button is like our appendix at this time :) , I have not thought of a u
 
 I have shown a USB cable connected to the controller. This is unnecessary unless you want to collect data from the controller. The output data is in the following format:
 
-`Time (ms) dTerr Toutside Tinside Tdewpoint Humidity(%) PWM`
+`Time(ms) dTerr(degC) Toutside(degC) Tinside(degC) Tdewpoint(degC) Humidity(%) PWM`
 
+where
+* `Time` is the time in ms since the controller started up.
+* `dTerr` is the control loop error in deg C.
+* `Toutside` is the temperature outside the dew shield, i.e. ambient temperature, in deg C.
+* `Tinside` is the temperature inside in deg C the dew shield.
+* `Tdewpoint` is the dew point temperature in deg C calculated from `Toutside` and the relative humidity.
+* `Humidity` is the relative humidity in % measured by the humidity probe.
+* `PWM` is the pulse width modulation factor. 0 means no power is sent to the heaters while 255 means the heaters are on 100% of the time.
 
 ## Graphics display
 
