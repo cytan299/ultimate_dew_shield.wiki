@@ -34,7 +34,7 @@ The push button is like our appendix at this time :) , I have not thought of a u
 
 ## Graphics display
 
-I think the coolest thing about the temperature controller is its graphics display. The parameters that it displays are labelled in the picture below.
+I think the coolest thing about the _Ultimate Dew Shield_ besides the dew shield is the graphics display of the temperature controller. The parameters that it displays are labelled in the picture below.
 
 
 
