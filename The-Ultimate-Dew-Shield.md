@@ -59,7 +59,7 @@ where
 
 ### Capturing the data
 
-On a Mac, it is trivial to collect the data. First, you must locate the serial port where the controller is connected. It should be called something like `/dev/usbserial1121` or similar, then executing the following will write the data to a file called `data.dat` and to stdout
+On a Mac, it is trivial to collect the data. First, you have to connect a USB cable from the controller to the Mac with the controller **off**. After powering the controller, you must locate the serial port where the controller is connected on the Mac. It should be called something like `/dev/usbserial1121` or similar, then executing the following on a console will write the data to a file called `data.dat` and to stdout
 
 `cat /dev/usbserial1121 | tee data.dat`
 
