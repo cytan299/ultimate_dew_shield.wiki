@@ -18,6 +18,10 @@ Here are the guides that I have written for building the dew shield and the elec
 * **Dew Shield** [assembly manual](https://github.com/cytan299/ultimate_dew_shield/tree/master/howto/dew_shield.pdf)
 * **Controller** [build guide] (https://github.com/cytan299/ultimate_dew_shield/tree/master/howto/controller.pdf)
 
+# Operating the temperature controller
+
+I have made the controller really easy to operate: just plug it in and set up the offset temperature above the ambient and dew point temperatures with the pot.
+
 # Copyright
 All the software, documentation, hardware that I have written is
 copyright 2016 C.Y. Tan.
