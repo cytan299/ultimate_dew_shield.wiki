@@ -34,7 +34,7 @@ The push button is like our appendix at this time :) , I have not thought of a u
 
 ![Controller cabling](https://github.com/cytan299/ultimate_dew_shield/blob/master/wiki_pics/cabling.png)
 
-I have shown a USB cable connected to the controller. This is unnecessary unless you want to collect data from the controller. The output data is in the following format:
+I have shown a USB cable connected to the controller. This is unnecessary unless you want to collect data from the controller. The output data is has the following format:
 
 `Time(ms) dTerr(degC) Toutside(degC) Tinside(degC) Tdewpoint(degC) Humidity(%) PWM`
 
@@ -49,7 +49,11 @@ where
 
 ## Graphics display
 
-I think the coolest thing about the _Ultimate Dew Shield_ besides the dew shield is the graphics display of the temperature controller. The parameters that it displays are labelled in the picture below.
+I think the coolest thing about the _Ultimate Dew Shield_ besides the dew shield is the graphics display of the temperature controller. The parameters that it displays are labelled in the picture below:
+
+![Graphics display](https://github.com/cytan299/ultimate_dew_shield/blob/master/wiki_pics/displayB.png)
+
+
 
 
 
