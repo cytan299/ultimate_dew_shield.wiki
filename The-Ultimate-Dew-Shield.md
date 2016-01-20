@@ -23,7 +23,9 @@ Here are the guides that I have written for building the dew shield and the elec
 I have made the controller really easy to operate: just add power (5 V at 3 A) in and set up the offset temperature above the ambient and dew point temperatures with the pot. The offset temperature "Ts" has the following effect:
 
 `Tinside = Tambient + Ts` when `Tambient > Tdewpoint` 
+
 or
+
 `Tinside = Tdewpoint + Ts`when `Tambient < Tdewpoint`
 
 # Copyright
