@@ -53,11 +53,7 @@ I think the coolest thing about the _Ultimate Dew Shield_ besides the dew shield
 
 ![Graphics display](https://github.com/cytan299/ultimate_dew_shield/blob/master/wiki_pics/displayB.png)
 
-
-
-
-
-
+The display is refreshed about once a second.
 
 # Copyright
 All the software, documentation, hardware that I have written is
