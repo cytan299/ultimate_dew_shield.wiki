@@ -38,7 +38,7 @@ where `Tinside` is the temperature inside the dew shield, `Toutside` is the ambi
 
 I would suggest that `dTs = 2` degC because from experiments that I have done `dTs = 5` degC causes turbulence and the images would move around.
 
-As for the push button, it is like our appendix at this time :) , I have not thought of a use for it, but I have reserved it for future upgrades. 
+As for the push button, it toggles between full information display and minimum information display.
 
 The cabling of the controller is shown below:
 
