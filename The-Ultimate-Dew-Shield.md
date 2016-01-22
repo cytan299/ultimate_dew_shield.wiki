@@ -71,11 +71,9 @@ I think the coolest thing about the _Ultimate Dew Shield_ besides the dew shield
 
 ![Full graphics display](https://github.com/cytan299/ultimate_dew_shield/blob/master/wiki_pics/displayB.png)
 
-* The second mode is the minimum information display. The parameters are cycled through once per second.
+* The second mode is the minimum information display. In this mode, only one line is displayed. The parameters on this line are cycled once per second.
 
 ![Minimum Graphics display](https://github.com/cytan299/ultimate_dew_shield/blob/master/wiki_pics/IMG_2501.jpg)
-
-
 
 # Copyright
 All the software, documentation, hardware that I have written is
