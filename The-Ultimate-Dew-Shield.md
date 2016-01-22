@@ -65,11 +65,17 @@ On a Mac, it is trivial to collect the data. First, you have to connect a USB ca
 
 ## Graphics display
 
-I think the coolest thing about the _Ultimate Dew Shield_ besides the dew shield is the graphics display of the temperature controller. The parameters that it displays are labelled in the picture below:
+I think the coolest thing about the _Ultimate Dew Shield_ besides the dew shield is the graphics display of the temperature controller. There are two display modes:
 
-![Graphics display](https://github.com/cytan299/ultimate_dew_shield/blob/master/wiki_pics/displayB.png)
+* The first mode is the full information display and is refreshed once per second. The parameters that it displays are labelled in the picture below:
 
-The display is refreshed about once a second.
+![Full graphics display](https://github.com/cytan299/ultimate_dew_shield/blob/master/wiki_pics/displayB.png)
+
+* The second mode is the minimum information display. The parameters are cycled through once per second.
+
+![Minimum Graphics display](https://github.com/cytan299/ultimate_dew_shield/blob/master/wiki_pics/IMG_2501.jpg)
+
+
 
 # Copyright
 All the software, documentation, hardware that I have written is
